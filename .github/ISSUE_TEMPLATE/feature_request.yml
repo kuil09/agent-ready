@@ -1,0 +1,29 @@
+name: Feature request
+description: Propose a product or scoring improvement
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or maintainer problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the expected behavior or UX.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why this matters
+      description: Explain the expected impact on AI audit quality or project maintainability.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

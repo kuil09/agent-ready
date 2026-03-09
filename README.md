@@ -2,6 +2,16 @@
 
 Next.js application that audits how readable and citable a public website is for AI systems.
 
+## Project status
+
+This repository is open source and usable locally today. It is currently a development-first version of the service:
+
+- the web UI, scan engine, and scoring model work locally
+- scan state is stored in memory for development
+- Redis/Postgres adapters are still future work for production deployment
+
+If you want to self-host it, you need a server runtime. This is not a static-only app.
+
 ## Features
 
 - Public URL submission and async scan flow
@@ -19,6 +29,14 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+## Verification
+
+```bash
+npm run typecheck
+npm test
+npm run build
+```
 
 ## API
 
@@ -126,3 +144,10 @@ Low score:
 - The current implementation keeps scan state in memory for local development.
 - Queue and persistence are isolated behind modules so Redis/Postgres adapters can replace them later.
 - Playwright is used when available; if Chromium is unavailable, the fetcher falls back to server HTML.
+
+## Open source
+
+- License: MIT
+- Contributing guide: [CONTRIBUTING.md](/Users/al03140583/Developer/agent-ready/CONTRIBUTING.md)
+- Code of conduct: [CODE_OF_CONDUCT.md](/Users/al03140583/Developer/agent-ready/CODE_OF_CONDUCT.md)
+- Security policy: [SECURITY.md](/Users/al03140583/Developer/agent-ready/SECURITY.md)
